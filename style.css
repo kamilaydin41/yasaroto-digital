@@ -1,7 +1,7 @@
  :root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; background:#020503; }
 * { box-sizing:border-box; }
 html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#020503; }
-.stage { position:relative; width:min(100vw,177.7778vh); height:min(100vh,56.25vw); margin:auto; top:50%; transform:translateY(-50%); overflow:hidden; background:#030805; }
+.stage { container-type:inline-size; position:relative; width:min(100vw,177.7778vh); height:min(100vh,56.25vw); margin:auto; top:50%; transform:translateY(-50%); overflow:hidden; background:#030805; }
 .poster { display:block; width:100%; height:100%; object-fit:fill; }
 
 .live-panel { position:absolute; top:2.6%; right:2%; width:40.7%; height:9.5%; min-height:0; padding:0 1.2%; display:flex; align-items:center; gap:1.5%; border:2px solid #60ff00; border-radius:18px; background:linear-gradient(110deg,rgba(1,9,5,.99),rgba(2,7,5,.99)); box-shadow:0 0 18px rgba(81,255,0,.3),inset 0 0 15px rgba(81,255,0,.08); }
@@ -37,3 +37,48 @@ html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#0205
 @media (max-aspect-ratio:4/3) { .stage { width:100vw; height:56.25vw; top:50%; } }
 @media (max-width:700px) { .weather-panel { border-width:1px; border-radius:6px; } .weather-details { gap:.15em .5em; } }
 @media (prefers-reduced-motion:reduce) { * { transition:none!important; } }
+
+
+/* v1.2.3: strong, cache-busted readability overrides for 16:9 signage */
+.stage .date, .stage #date {
+  font-size: clamp(20px, 1.65cqw, 34px) !important;
+  line-height: 1.15 !important;
+  font-weight: 900 !important;
+}
+.stage .dayline {
+  font-size: clamp(11px, 1.05cqw, 19px) !important;
+  line-height: 1.15 !important;
+  font-weight: 900 !important;
+}
+.stage .time, .stage #time {
+  font-size: clamp(32px, 3.25cqw, 66px) !important;
+  line-height: 1 !important;
+  font-weight: 900 !important;
+}
+.stage .calendar-icon, .stage .clock-icon {
+  font-size: clamp(25px, 2.8cqw, 52px) !important;
+}
+.stage .weather-heading {
+  font-size: clamp(11px, 1.0cqw, 18px) !important;
+}
+.stage .weather-icon {
+  font-size: clamp(34px, 3.5cqw, 64px) !important;
+}
+.stage .weather-temp, .stage #weather-temp {
+  font-size: clamp(40px, 4.1cqw, 76px) !important;
+  line-height: 1 !important;
+  font-weight: 900 !important;
+}
+.stage .weather-condition {
+  font-size: clamp(13px, 1.2cqw, 21px) !important;
+  line-height: 1.15 !important;
+}
+.stage .weather-details {
+  font-size: clamp(11px, .92cqw, 17px) !important;
+}
+.stage .weather-credit {
+  font-size: clamp(9px, .72cqw, 13px) !important;
+}
+.stage .weather-updated {
+  font-size: clamp(8px, .62cqw, 11px) !important;
+}

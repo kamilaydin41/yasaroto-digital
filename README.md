@@ -1,8 +1,10 @@
-# Yaşar OTO — Dijital Servis Panosu v1.2.2
+# Yaşar OTO Dijital Servis Panosu v1.2.3
 
-Tipografi iyileştirmesi: tarih, saat ve hava durumu yazıları TV/Full HD ekranda daha rahat okunacak şekilde büyütüldü. Ana pano görseli, renkler, yerleşim dili ve QR kodu değiştirilmedi.
+Bu sürüm, tarih/saat/hava durumu yazılarının küçük kalması sorununa yönelik güçlü tipografi düzeltmesi içerir.
 
-## Güncelleme
-GitHub deposunun kök dizinindeki `style.css` dosyasını bu paketteki dosyayla değiştirin. Başka dosyayı değiştirmeniz gerekmiyor. Commit/push sonrası Vercel otomatik deploy eder.
+**Önemli:** Bu kez `index.html` içindeki CSS bağlantısı `style.css?v=1.2.3` olarak güncellendi. Böylece tarayıcı/Vercel eski CSS önbelleğini kullanmaz. Yazı boyutları 16:9 pano kapsayıcısına göre ölçeklenir ve `!important` ile eski kurallara karşı önceliklendirilir.
 
-Bu sürümde tarih, saat ve hava durumu panelinin konumu ve boyutları büyük ölçüde korunmuştur; yalnızca panel içi yazı ve ikonlar büyütülmüş, hava kartına okunabilirlik için az miktarda ek yükseklik verilmiştir.
+## GitHub güncelleme
+ZIP'i açıp içindeki `yasar-oto-v1.2.3` klasörünün içindeki dosyaları depo köküne yükleyin. Özellikle hem `index.html` hem `style.css` dosyalarını birlikte değiştirin. `assets` ve `app.js` dosyalarını da aynı paketten koruyun. Commit/push sonrası Vercel deploy eder.
+
+Deploy tamamlandıktan sonra sayfayı Ctrl+F5 ile yenileyin.
