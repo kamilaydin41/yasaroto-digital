@@ -1,10 +1,37 @@
-# Yaşar OTO Dijital Servis Panosu v1.2.3
+# Yaşar OTO — Dijital Servis Panosu v1.1.0
 
-Bu sürüm, tarih/saat/hava durumu yazılarının küçük kalması sorununa yönelik güçlü tipografi düzeltmesi içerir.
+Bu sürüm **saf HTML + CSS + JavaScript** olarak hazırlanmıştır. React, Vite, npm paketi veya derleme adımı gerektirmez. Bu nedenle Vercel'e statik site olarak doğrudan yayınlanır.
 
-**Önemli:** Bu kez `index.html` içindeki CSS bağlantısı `style.css?v=1.2.3` olarak güncellendi. Böylece tarayıcı/Vercel eski CSS önbelleğini kullanmaz. Yazı boyutları 16:9 pano kapsayıcısına göre ölçeklenir ve `!important` ile eski kurallara karşı önceliklendirilir.
+## GitHub'a yükleme
 
-## GitHub güncelleme
-ZIP'i açıp içindeki `yasar-oto-v1.2.3` klasörünün içindeki dosyaları depo köküne yükleyin. Özellikle hem `index.html` hem `style.css` dosyalarını birlikte değiştirin. `assets` ve `app.js` dosyalarını da aynı paketten koruyun. Commit/push sonrası Vercel deploy eder.
+1. ZIP'i açın.
+2. `yasar-oto-dijital-ekran` klasörünün **içindeki** `index.html`, `style.css`, `app.js` ve `assets` klasörünü GitHub deposunun köküne yükleyin.
+3. `index.html` dosyası repository ana sayfasında görünmelidir; projeyi bir alt klasör içinde bırakmayın.
 
-Deploy tamamlandıktan sonra sayfayı Ctrl+F5 ile yenileyin.
+## Vercel ayarları
+
+GitHub deposunu Vercel'de **Add New → Project** ile içe aktarın.
+
+- Framework Preset: **Other**
+- Root Directory: `./` (repository kökü)
+- Build Command: **Override kapalı / boş**
+- Output Directory: **Override kapalı / boş** (site dosyaları kökten sunulur)
+- Install Command: **boş**
+
+Sonra Deploy'a basın. Bu sürümde `npm install` veya `npm run build` çalıştırılmamalıdır.
+
+## Özellikler
+
+- Saat ve tarih her saniye cihazın yerel saatine göre güncellenir.
+- QR kod gerçek QR standardında üretilmiştir ve `https://www.yasaroto41.com/` adresini açar.
+- QR görseline tıklamak da web sitesini yeni sekmede açar.
+- Tam ekran düğmesi vardır.
+- 16:9 pano oranı korunur.
+
+## Dosyalar
+
+- `index.html` — ana sayfa
+- `style.css` — pano yerleşimi
+- `app.js` — canlı saat/tarih ve tam ekran davranışı
+- `assets/yasar-oto-pano.png` — pano görseli
+- `assets/yasar-oto-qr.svg` — çalışan web sitesi QR kodu
