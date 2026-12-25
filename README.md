@@ -1,37 +1,24 @@
-# Yaşar OTO — Dijital Servis Panosu v1.1.0
+# Yaşar OTO — Dijital Servis Panosu v1.2.0
 
-Bu sürüm **saf HTML + CSS + JavaScript** olarak hazırlanmıştır. React, Vite, npm paketi veya derleme adımı gerektirmez. Bu nedenle Vercel'e statik site olarak doğrudan yayınlanır.
+Saf HTML + CSS + JavaScript. React, Vite, npm paketi veya derleme adımı gerektirmez; Vercel'de statik site olarak yayınlanır.
 
-## GitHub'a yükleme
-
+## GitHub / Vercel
 1. ZIP'i açın.
-2. `yasar-oto-dijital-ekran` klasörünün **içindeki** `index.html`, `style.css`, `app.js` ve `assets` klasörünü GitHub deposunun köküne yükleyin.
-3. `index.html` dosyası repository ana sayfasında görünmelidir; projeyi bir alt klasör içinde bırakmayın.
-
-## Vercel ayarları
-
-GitHub deposunu Vercel'de **Add New → Project** ile içe aktarın.
-
-- Framework Preset: **Other**
-- Root Directory: `./` (repository kökü)
-- Build Command: **Override kapalı / boş**
-- Output Directory: **Override kapalı / boş** (site dosyaları kökten sunulur)
-- Install Command: **boş**
-
-Sonra Deploy'a basın. Bu sürümde `npm install` veya `npm run build` çalıştırılmamalıdır.
+2. Bu klasörün içindeki dosyaları GitHub deposunun köküne yükleyin. `index.html` depo kökünde görünmelidir.
+3. Vercel'de Framework Preset: **Other**; Build Command, Output Directory ve Install Command boş/override kapalı olmalıdır.
+4. Yeni commit sonrasında Vercel otomatik deploy eder.
 
 ## Özellikler
-
-- Saat ve tarih her saniye cihazın yerel saatine göre güncellenir.
-- QR kod gerçek QR standardında üretilmiştir ve `https://www.yasaroto41.com/` adresini açar.
-- QR görseline tıklamak da web sitesini yeni sekmede açar.
-- Tam ekran düğmesi vardır.
-- 16:9 pano oranı korunur.
+- 16:9 Full HD pano, canlı tarih ve saniyeli saat.
+- QR kod: https://www.yasaroto41.com/
+- Tam ekran düğmesi.
+- İzmit / Kocaeli için güncel sıcaklık, koşul, hissedilen sıcaklık ve rüzgâr.
+- Hava verisi 20 dakikada bir yenilenir; bağlantı hatasında güvenli durum mesajı gösterilir.
+- Hava kaynağı: Visual Crossing Weather. Kaynak bağlantısı hava panelinin içinde gösterilir. Anahtarsız ücretsiz erişim adil kullanım sınırlarına ve kaynak belirtme koşullarına tabidir.
 
 ## Dosyalar
-
-- `index.html` — ana sayfa
+- `index.html` — ana sayfa ve hava durumu paneli
 - `style.css` — pano yerleşimi
-- `app.js` — canlı saat/tarih ve tam ekran davranışı
+- `app.js` — saat, tam ekran ve hava durumu entegrasyonu
 - `assets/yasar-oto-pano.png` — pano görseli
-- `assets/yasar-oto-qr.svg` — çalışan web sitesi QR kodu
+- `assets/yasar-oto-qr.svg` — web sitesi QR kodu
