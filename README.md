@@ -1,17 +1,8 @@
-# Yaşar OTO — Dijital Servis Panosu v1.2.1
+# Yaşar OTO — Dijital Servis Panosu v1.2.2
 
-Düzeltme sürümü: ana 16:9 yerleşim, tarih-saat paneli ve QR kod konumlandırması geri yüklendi. Hava durumu kartı ana görselin sağ üst servis alanında kompakt tutulur.
+Tipografi iyileştirmesi: tarih, saat ve hava durumu yazıları TV/Full HD ekranda daha rahat okunacak şekilde büyütüldü. Ana pano görseli, renkler, yerleşim dili ve QR kodu değiştirilmedi.
 
-## Vercel / GitHub güncellemesi
-1. ZIP'i açın.
-2. `yasar-oto-v1.2.1` klasöründeki dosyaları GitHub deposunun kök dizinine yükleyin; `index.html` kökte olmalı.
-3. `index.html`, `style.css`, `app.js` ve `assets` klasörünü güncelleyin.
-4. Vercel otomatik deploy eder. Framework Preset: Other; build/install/output komutları boş.
+## Güncelleme
+GitHub deposunun kök dizinindeki `style.css` dosyasını bu paketteki dosyayla değiştirin. Başka dosyayı değiştirmeniz gerekmiyor. Commit/push sonrası Vercel otomatik deploy eder.
 
-## Özellikler
-- 16:9 Full HD pano
-- Canlı tarih ve saniyeli saat
-- Çalışan web sitesi QR kodu
-- İzmit / Kocaeli canlı hava durumu; 20 dakikada bir yenileme
-- Tam ekran düğmesi
-- Saf HTML/CSS/JS; derleme gerektirmez
+Bu sürümde tarih, saat ve hava durumu panelinin konumu ve boyutları büyük ölçüde korunmuştur; yalnızca panel içi yazı ve ikonlar büyütülmüş, hava kartına okunabilirlik için az miktarda ek yükseklik verilmiştir.
