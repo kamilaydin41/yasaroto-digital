@@ -1,4 +1,4 @@
-# Yaşar OTO Dijital Servis Panosu v1.2.5
+# Yaşar OTO Dijital Servis Panosu v1.2.4
 
 ## Vestel Smart TV uyumluluk düzeltmesi
 
@@ -23,7 +23,3 @@ Bu sürümde mevcut pano tasarımı korunarak tarih/saat ve hava durumu JavaScri
 
 ## Test notu
 Saat/tarih internet gerektirmeden çalışır; ancak televizyonun sistem saati doğru olmalıdır. Bu sürüm hava durumu servisine mevcut projedeki Visual Crossing adresi üzerinden bağlanmayı sürdürür. Gerçek Vestel modelinde test edilmelidir.
-
-
-## v1.2.5 ekran okunabilirliği
-Tarih ve saat yazıları büyütüldü. Vestel gibi eski Smart TV tarayıcılarında daha tutarlı sonuç için sabit piksel değerleri kullanıldı; pano üst bilgi panelinin genişliği de artırıldı. Tasarımın geri kalanı korunmuştur.
