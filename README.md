@@ -1,37 +1,25 @@
-# Yaşar OTO — Dijital Servis Panosu v1.1.0
+# Yaşar OTO Dijital Servis Panosu v1.2.4
 
-Bu sürüm **saf HTML + CSS + JavaScript** olarak hazırlanmıştır. React, Vite, npm paketi veya derleme adımı gerektirmez. Bu nedenle Vercel'e statik site olarak doğrudan yayınlanır.
+## Vestel Smart TV uyumluluk düzeltmesi
 
-## GitHub'a yükleme
+Bu sürümde mevcut pano tasarımı korunarak tarih/saat ve hava durumu JavaScript kodu eski Smart TV tarayıcılarıyla daha uyumlu hale getirildi.
 
-1. ZIP'i açın.
-2. `yasar-oto-dijital-ekran` klasörünün **içindeki** `index.html`, `style.css`, `app.js` ve `assets` klasörünü GitHub deposunun köküne yükleyin.
-3. `index.html` dosyası repository ana sayfasında görünmelidir; projeyi bir alt klasör içinde bırakmayın.
+### Yapılan değişiklikler
+- Tarih ve saat kodu ES5 uyumlu hale getirildi.
+- `Intl.DateTimeFormat` bağımlılığı kaldırıldı.
+- Türkiye saati sabit UTC+3 olarak hesaplanıyor.
+- Saat ilk sayfa açılışında hemen gösteriliyor ve saniyede bir yenileniyor.
+- Hava durumu için `fetch`, `async/await`, template string, optional chaining ve `AbortSignal.timeout` yerine `XMLHttpRequest` kullanılıyor.
+- Hava durumu başarısız olsa bile tarih ve saat çalışmaya devam ediyor.
+- Tam ekran özelliği desteklenmeyen TV'lerde hata vermeyecek şekilde korumalı hale getirildi.
+- CSS ve JavaScript dosyalarına `v=1.2.4` önbellek sürümü eklendi.
 
-## Vercel ayarları
+## Vercel'e yükleme
+1. ZIP dosyasını açın.
+2. İçindeki `yasar-oto-v1.2.3` klasörünün içindeki tüm dosyaları GitHub deposunun köküne yükleyin.
+3. `index.html`, `app.js`, `style.css` ve `assets` klasörünün birlikte güncellendiğinden emin olun.
+4. Commit/push yapın ve Vercel deploy işleminin tamamlanmasını bekleyin.
+5. Vestel TV tarayıcısında pano adresini yeniden açın. Mümkünse tarayıcı önbelleğini temizleyin veya sayfayı kapatıp yeniden açın.
 
-GitHub deposunu Vercel'de **Add New → Project** ile içe aktarın.
-
-- Framework Preset: **Other**
-- Root Directory: `./` (repository kökü)
-- Build Command: **Override kapalı / boş**
-- Output Directory: **Override kapalı / boş** (site dosyaları kökten sunulur)
-- Install Command: **boş**
-
-Sonra Deploy'a basın. Bu sürümde `npm install` veya `npm run build` çalıştırılmamalıdır.
-
-## Özellikler
-
-- Saat ve tarih her saniye cihazın yerel saatine göre güncellenir.
-- QR kod gerçek QR standardında üretilmiştir ve `https://www.yasaroto41.com/` adresini açar.
-- QR görseline tıklamak da web sitesini yeni sekmede açar.
-- Tam ekran düğmesi vardır.
-- 16:9 pano oranı korunur.
-
-## Dosyalar
-
-- `index.html` — ana sayfa
-- `style.css` — pano yerleşimi
-- `app.js` — canlı saat/tarih ve tam ekran davranışı
-- `assets/yasar-oto-pano.png` — pano görseli
-- `assets/yasar-oto-qr.svg` — çalışan web sitesi QR kodu
+## Test notu
+Saat/tarih internet gerektirmeden çalışır; ancak televizyonun sistem saati doğru olmalıdır. Bu sürüm hava durumu servisine mevcut projedeki Visual Crossing adresi üzerinden bağlanmayı sürdürür. Gerçek Vestel modelinde test edilmelidir.
